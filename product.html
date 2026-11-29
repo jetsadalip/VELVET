@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สินค้าทั้งหมด | Body Scent</title>
+  <meta name="description" content="น้ำหอมฉีดตัวและโรลออน Body Scent ขนาด 30ml และ 100ml เลือกกรองตามอารมณ์ได้">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* เฉพาะหน้า product */
+    .nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+
+    .page-head { padding: var(--space-5) 0 0; }
+    .page-title {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    .catalog { padding: var(--space-4) 0 var(--space-6); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html" aria-current="page">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1 class="page-title">สินค้าทั้งหมด</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lead">น้ำหอมฉีดตัวและโรลออน ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <div class="container">
+        <div id="filter-bar" role="group" aria-label="กรองสินค้าตามอารมณ์"></div>
+        <div id="product-list" aria-live="polite">
+          <p class="muted">กำลังโหลดสินค้า...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent น้ำหอมฉีดตัวและโรลออน</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

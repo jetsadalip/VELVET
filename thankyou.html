@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณที่สั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* เฉพาะหน้า thankyou */
+    .thanks {
+      display: flex;
+      align-items: center;
+      min-height: calc(100vh - 72px);
+      min-height: calc(100svh - 72px);
+    }
+    .thanks .container { max-width: 720px; }
+    .thanks h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.5; margin-bottom: 0; }
+    @media (max-width: 640px) {
+      .thanks { min-height: calc(100vh - 60px); min-height: calc(100svh - 60px); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="thanks">
+    <div class="container center">
+      <h1>ขอบคุณที่สั่งซื้อ</h1>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="lead">เราได้รับคำสั่งซื้อของคุณแล้ว ทีมงานจะติดต่อกลับตามช่องทางที่คุณระบุไว้</p>
+      <a class="btn" href="index.html">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent น้ำหอมฉีดตัวและโรลออน</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

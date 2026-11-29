@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อสินค้า | Body Scent</title>
+  <meta name="description" content="สั่งซื้อน้ำหอมฉีดตัวและโรลออน Body Scent">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* เฉพาะหน้า order */
+    .page-head { padding: var(--space-5) 0 0; }
+    .page-title {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    .order { padding: var(--space-4) 0 var(--space-6); }
+    .form .btn { justify-self: start; margin-top: var(--space-1); }
+    .field input::placeholder,
+    .field textarea::placeholder { color: var(--beige-deep); }
+    @media (max-width: 640px) {
+      .form .btn { justify-self: stretch; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1 class="page-title">สั่งซื้อสินค้า</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lead">ตรวจสอบรายการและจำนวนเงิน แล้วกรอกข้อมูลติดต่อเพื่อยืนยันคำสั่งซื้อ</p>
+      </div>
+    </section>
+
+    <section class="order">
+      <div class="container">
+        <form id="orderForm" class="form">
+          <div class="field">
+            <label for="customerName">ชื่อลูกค้า</label>
+            <input type="text" id="customerName" name="customerName" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="contact">เบอร์โทร / Line</label>
+            <input type="text" id="contact" name="contact" required>
+          </div>
+
+          <div class="field">
+            <label for="items">รายการสินค้า</label>
+            <textarea id="items" name="items" rows="2" placeholder="เช่น น้ำหอมฉีดตัว Fresh เล็ก 30ml" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="total">จำนวนเงินรวม (บาท)</label>
+            <input type="text" id="total" name="total" inputmode="decimal" required>
+          </div>
+
+          <div class="field">
+            <label for="note">หมายเหตุ</label>
+            <textarea id="note" name="note" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--accent">ยืนยันสั่งซื้อ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent น้ำหอมฉีดตัวและโรลออน</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

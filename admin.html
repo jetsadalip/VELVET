@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>รายการสั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* เฉพาะหน้า admin */
+    .page-head { padding: var(--space-5) 0 0; }
+    .page-title {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    .orders { padding: var(--space-4) 0 var(--space-6); }
+
+    .table-wrap { overflow-x: auto; }
+    #ordersTable {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    #ordersTable th,
+    #ordersTable td {
+      padding: 1rem 1.25rem 1rem 0;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.7;
+    }
+    #ordersTable thead th {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line-strong);
+    }
+    #ordersTable tbody tr { border-bottom: 1px solid var(--line); }
+    #ordersTable tbody td:first-child { white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1 class="page-title">รายการสั่งซื้อ</h1>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="orders">
+      <div class="container">
+        <div class="table-wrap">
+          <table id="ordersTable" aria-label="รายการสั่งซื้อ เรียงจากล่าสุด">
+            <thead>
+              <tr>
+                <th scope="col">วันเวลา</th>
+                <th scope="col">ชื่อลูกค้า</th>
+                <th scope="col">เบอร์โทร/Line</th>
+                <th scope="col">รายการสินค้า</th>
+                <th scope="col">จำนวนเงินรวม</th>
+                <th scope="col">หมายเหตุ</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent น้ำหอมฉีดตัวและโรลออน</span>
+      <span>© 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
