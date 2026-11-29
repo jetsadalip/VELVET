@@ -1,4 +1,4 @@
-// Body Scent — รายการสินค้า
+// VELVET — รายการสินค้า
 // mood: fresh | sweet | confident | romance  (ใช้คู่กับ data-mood ใน style.css)
 // type: spray | roll-on
 
