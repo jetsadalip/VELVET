@@ -1,5 +1,5 @@
 /* =========================================================
-   Body Scent — script.js (ใช้ร่วมกันทุกหน้า)
+   VELVET — script.js (ใช้ร่วมกันทุกหน้า)
    ทำงานตาม element ที่พบในหน้านั้นๆ:
    - product.html : #filter-bar, #product-list
    - order.html   : #orderForm, #customerName, #contact, #items, #total, #note
